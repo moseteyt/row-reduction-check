@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>row-reduction-check</title>
+<meta name="description" content="Paste a row reduction done by hand and see the first step that is wrong, and which number. Pega una reducción de matrices hecha a mano y mira el primer paso mal.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <span class="brand">row-reduction-check</span>
+  <button type="button" id="lang" class="link"></button>
+</header>
+<main>
+  <section id="write">
+    <h1 data-t="heading"></h1>
+    <p data-t="lead"></p>
+    <label for="work" data-t="field"></label>
+    <textarea id="work" rows="13" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="error"></textarea>
+    <p id="error" role="alert"></p>
+    <div class="actions">
+      <button type="button" id="go" class="primary" data-t="check"></button>
+      <button type="button" id="example" data-t="example"></button>
+      <button type="button" id="clear" data-t="clear"></button>
+    </div>
+    <details>
+      <summary data-t="howTitle"></summary>
+      <ul id="how"></ul>
+    </details>
+  </section>
+  <section id="result" hidden>
+    <h2 id="verdict" tabindex="-1"></h2>
+    <ol id="steps"></ol>
+    <p id="end"></p>
+    <details id="answer"><summary data-t="answer"></summary><div></div></details>
+  </section>
+</main>
+<footer><p data-t="privacy"></p><p><a href="https://github.com/moseteyt/row-reduction-check" data-t="source"></a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
