@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: 24
       - name: Logic tests
-        run: node --test tests/
+        run: node --test tests/*.test.mjs
       - name: Browser tests (Chromium, Firefox and WebKit)
         run: |
           npm install --no-save --no-audit --no-fund playwright

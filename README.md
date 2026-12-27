@@ -41,7 +41,7 @@ Answer:
 ## Limits
 
 - **In a square matrix without a right-hand column, or with two columns, almost any numbers can be reached** by some operation. Those steps are never called wrong only for that: if they look like a slip, the page says "look at it". Write the operation and there is no doubt.
-- Without the operation, the number to blame is a guess: the simplest operation that explains the rest of the row. In 392 random reductions with one changed number it pointed at the right one in 389 (`node --test tests/` repeats this). With several slips in a row it says only that the row is wrong.
+- Without the operation, the number to blame is a guess: the simplest operation that explains the rest of the row. In 392 random reductions with one changed number it pointed at the right one in 389 (`node --test tests/*.test.mjs` repeats this). With several slips in a row it says only that the row is wrong.
 - Rounded decimals count as wrong: 0.33 is not 1/3.
 - It does not read photos or handwriting, and it does not give marks.
 - Up to 12 × 16, and 60 matrices at a time. Only numbers, no letters or parameters.
@@ -52,7 +52,7 @@ It is a page without a server: what you type is not sent or saved, and the page'
 
 ## Development
 
-No dependencies. `node --test tests/` for the arithmetic; `tests/browser.mjs` uses the page in Chromium, Firefox and WebKit (needs `playwright`). To try it: `python3 -m http.server -d site`.
+No dependencies. `node --test tests/*.test.mjs` for the arithmetic; `tests/browser.mjs` uses the page in Chromium, Firefox and WebKit (needs `playwright`). To try it: `python3 -m http.server -d site`.
 
 ## License
 

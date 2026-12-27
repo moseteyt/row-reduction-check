@@ -41,7 +41,7 @@ Respuesta:
 ## Límites
 
 - **En una matriz cuadrada sin columna de resultados, o con dos columnas, a casi cualquier número se llega** con alguna operación. Esos pasos nunca se dan por malos solo por eso: si parecen un despiste, la página dice «míralo». Escribe la operación y no hay duda.
-- Sin la operación, el número culpable es una suposición: la operación más sencilla que explica el resto de la fila. En 392 reducciones al azar con un número cambiado señaló el correcto en 389 (`node --test tests/` lo repite). Con varios despistes en una fila solo dice que la fila está mal.
+- Sin la operación, el número culpable es una suposición: la operación más sencilla que explica el resto de la fila. En 392 reducciones al azar con un número cambiado señaló el correcto en 389 (`node --test tests/*.test.mjs` lo repite). Con varios despistes en una fila solo dice que la fila está mal.
 - Los decimales redondeados cuentan como error: 0,33 no es 1/3.
 - No lee fotos ni letra a mano, y no pone nota.
 - Hasta 12 × 16, y 60 matrices de una vez. Solo números, sin letras ni parámetros.
@@ -52,7 +52,7 @@ Es una página sin servidor: lo que escribes no se envía ni se guarda, y las pr
 
 ## Desarrollo
 
-Sin dependencias. `node --test tests/` para las cuentas; `tests/browser.mjs` usa la página en Chromium, Firefox y WebKit (necesita `playwright`). Para probarla: `python3 -m http.server -d site`.
+Sin dependencias. `node --test tests/*.test.mjs` para las cuentas; `tests/browser.mjs` usa la página en Chromium, Firefox y WebKit (necesita `playwright`). Para probarla: `python3 -m http.server -d site`.
 
 ## Licencia
 
